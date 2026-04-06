@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Smitkumar Parmar 👋
 
-<!--
-**Smart123-12/Smart123-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 AI Builder | Prompt Engineer | No-Code Creator
+☁️ Google Cloud Learner 
+🚀 Building AI Agents without traditional code
+📍 Ahmedabad, Gujarat, India
 
-Here are some ideas to get you started:
+## 🛠️ What I Work With
+- 🧠 Prompt Engineering (Web, App, SaaS)
+- 🏗️ No-Code SaaS Building
+- ☁️ Google Cloud & Gemini API
+- 🔁 Agentic AI & n8n Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 📚 Currently Learning
+- 🔁 n8n — Automation & AI Workflows
+- 🤖 Agentic AI Systems
+- 📊 AI/ML Fundamentals
+- 🤖 AI Agents & Agentic AI (Learning)
+
+
+## 🎯 Goals
+- 💼 Freelancing with AI & No-Code projects
+- 👨‍💻 Career in AI/ML field
+- 📂 Building a strong project portfolio
+- 📚 Continuously learning & growing
+
+
+## 📫 Connect
+🌐 g.dev/smitparmar
+💼 linkedin.com/in/parmar-smit-101490196
