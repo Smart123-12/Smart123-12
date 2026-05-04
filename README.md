@@ -1,42 +1,54 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7F77DD&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Smitkumar+Parmar+%F0%9F%91%8B;AI+Builder+%7C+Prompt+Engineer;No-Code+%26+Agentic+AI+Creator;Google+Cloud+%26+Gemini+Practitioner)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7F77DD&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Smitkumar+Parmar+%F0%9F%91%8B;Full-Stack+Developer+%7C+AI+Builder;React+%7C+Node.js+%7C+MongoDB;Google+Cloud+%26+Freelancer)](https://git.io/typing-svg)
 
-![AI Builder](https://img.shields.io/badge/🤖_AI_Builder-EEEDFE?style=flat)
-![Prompt Engineer](https://img.shields.io/badge/🧠_Prompt_Engineer-E1F5EE?style=flat)
+![Full-Stack Dev](https://img.shields.io/badge/💻_Full--Stack_Developer-EEEDFE?style=flat)
+![AI Builder](https://img.shields.io/badge/🤖_AI_Builder-E1F5EE?style=flat)
 ![Google Cloud](https://img.shields.io/badge/☁️_Google_Cloud-E6F1FB?style=flat)
-![Location](https://img.shields.io/badge/📍_Ahmedabad_Gujarat-F1EFE8?style=flat)
+![Location](https://img.shields.io/badge/📍_Rajkot_Gujarat-F1EFE8?style=flat)
 
 </div>
 
 ---
 
-## 🛠️ What I Work With
-- 🧠 Prompt Engineering (Web, App, SaaS)
-- 🏗️ No-Code SaaS Building
-- ☁️ Google Cloud & Gemini API
-- ⚡ Agentic AI & n8n Automation
+## 👨‍💻 About Me
+
+I build modern, scalable web applications and
+AI-powered tools that solve real business problems.
+
+I focus on clean design, fast performance,
+and delivering products that actually work —
+from first conversation to final deployment.
+
+---
+
+## 🛠️ What I Do
+
+- 🌐 Full-Stack Web Applications
+- 🤖 AI Chatbots & Automation Tools
+- ☁️ Cloud Deployment (Google Cloud, Netlify, Render)
+- ⚡ Workflow Automation (Make.com, Zapier, n8n)
+- 📝 AI Content & Copywriting
+
+---
 
 ## 📚 Currently Learning
+
 - 🔁 n8n — Automation & AI Workflows
 - 🤖 Agentic AI Systems
 - 📊 AI/ML Fundamentals
 - 🔮 Gemini API & Vertex AI
 
-## 🚀 Projects
-
-### 🏥 MediCap — Healthcare Management System
-> Doctor & Patient platform for Gujarat — Built with AI & deployed on Google Cloud Run
-
-![Node.js](https://img.shields.io/badge/Node.js-E6F1FB?style=flat)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-E1F5EE?style=flat)
-![JWT](https://img.shields.io/badge/JWT_Auth-EEEDFE?style=flat)
-[![Live Demo](https://img.shields.io/badge/🔗_Live_Demo-FAEEDA?style=flat)](https://medicap-536935184140.europe-west1.run.app)
+---
 
 ## 🏆 Achievements
+
 - 🥇 PromptWars Ahmedabad — Rank 18/100 (Score: 88.13%)
 - 🏗️ MediCap — Built & deployed on Google Cloud Run
-- 🤖 Built real-world projects using No-Code & Prompts
+- 🦷 DentalCare — Full-stack app live on Netlify & Render
+- 🤖 Built real-world projects using No-Code & AI
+
+---
 
 ## 🎓 Google Certifications & Badges
 
@@ -49,13 +61,21 @@
 - 📊 BigQuery ML & Data Analytics
 - 🔍 Multimodal RAG with Gemini
 
+---
+
 ## 🎯 Goals
-- 💼 Freelancing with AI & No-Code projects
-- 👨‍💻 Career in AI/ML field
+
+- 💼 Freelancing with AI & Full-Stack projects
+- 👨‍💻 Career in AI/ML & Web Development
 - 📂 Building a strong project portfolio
 - 📚 Continuously learning & growing
 
+---
+
 ## 📫 Connect
+
 [![G.dev](https://img.shields.io/badge/g.dev-smitparmar-4285F4?style=flat&logo=google)](https://g.dev/smitparmar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-parmar--smit-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/parmar-smit-101490196/)
+[![Upwork](https://img.shields.io/badge/Upwork-Smit_Parmar-6FDA44?style=flat&logo=upwork)](https://www.upwork.com/freelancers/~014d2b1316e8ac174c)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-7F77DD?style=flat)](https://smart123-12.github.io/smit-portfolio/)
 [![Google Skills](https://img.shields.io/badge/Google_Skills-Profile-34A853?style=flat&logo=google)](https://www.skills.google/public_profiles/8e4649a6-6758-4ae8-b098-19cbb2a22cb9)
