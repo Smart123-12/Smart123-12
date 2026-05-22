@@ -22,6 +22,20 @@ from first conversation to final deployment.
 
 ---
 
+## 🚀 Featured Deployed Projects
+
+| Project | Live Demo | Repository | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| ♻️ **EcoLoop** | [🌐 Visit Live](https://smart123-12.github.io/ecoloop/) | [💻 Repo](https://github.com/Smart123-12/ecoloop) | `Vite` `React` `TS` `Tailwind` `Framer Motion` |
+| 🤖 **AI Analyst** | [🌐 Visit Live](https://smart123-12.github.io/ai-analyst/) | [💻 Repo](https://github.com/Smart123-12/ai-analyst) | `Next.js` `NVIDIA Nemotron` `AI Agents` `Chart.js` |
+| 🏥 **MediCap** | [💻 Source Code](https://github.com/Smart123-12/medicap) | [💻 Repo](https://github.com/Smart123-12/medicap) | `React` `Node.js` `MongoDB` `JWT` `Google Cloud` |
+| 💰 **AarthIQ** | [💻 Source Code](https://github.com/Smart123-12/AarthIQ) | [💻 Repo](https://github.com/Smart123-12/AarthIQ) | `TypeScript` `React` `Gemini AI` `Financial Math` |
+| 💙 **BlueTax** | [💻 Source Code](https://github.com/Smart123-12/bluetax) | [💻 Repo](https://github.com/Smart123-12/bluetax) | `TypeScript` `React` `2026 IRS Brackets` `Client-side` |
+| 📊 **Nexus AI** | [💻 Source Code](https://github.com/Smart123-12/nexus-ai) | [💻 Repo](https://github.com/Smart123-12/nexus-ai) | `HTML` `Tailwind` `Chart.js` `Node.js` `Gemini AI` |
+| 🦷 **Dental Clinic** | [🌐 Visit Live](https://smart123-12.github.io/dental-clinic_12/) | [💻 Repo](https://github.com/Smart123-12/dental-clinic_12) | `React` `Node.js` `MongoDB` `CRUD` `Tailwind` |
+
+---
+
 ## 🛠️ What I Do
 
 - 🌐 Full-Stack Web Applications
